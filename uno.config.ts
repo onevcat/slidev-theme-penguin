@@ -1,4 +1,4 @@
-import { fonts, rules, shortcuts, theme, typography } from '@alvarosabu/ui'
+import { fonts, rules, shortcuts, theme } from '@alvarosabu/ui'
 import type {
   Preset,
 } from 'unocss'
@@ -16,7 +16,7 @@ export default defineConfig({
   rules,
   presets: [
     presetWebFonts(fonts) as unknown as Preset,
-    presetTypography(typography) as unknown as Preset,
+    presetTypography() as unknown as Preset,
   ],
   transformers: [transformerDirectives(), transformerVariantGroup()],
 })
